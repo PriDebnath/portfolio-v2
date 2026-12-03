@@ -97,6 +97,11 @@ div[aria-label="head-decorators-button-container"], div[aria-label="decorators-b
     animation: slideUp 0.4s ease;
 }
 
+.anim-slide-right {
+    animation: slideRight 0.4s ease;
+}
+
+
 @keyframes slideDown {
     0% {
         transform: translateY(-80%);
@@ -117,6 +122,18 @@ div[aria-label="head-decorators-button-container"], div[aria-label="decorators-b
 
     100% {
         transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight {
+    0% {
+        transform: translateX(-80%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
         opacity: 1;
     }
 }

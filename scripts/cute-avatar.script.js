@@ -37,6 +37,7 @@ const handleAllDecoratorsBox = (event, img, type) => {
     "anim-bounce",
     "anim-slide",
     "anim-slide-up",
+    "anim-slide-right",
     "anim-rotate",
     "anim-hair",
     "autumn-leaf",
@@ -63,7 +64,9 @@ const handleAllDecoratorsBox = (event, img, type) => {
       img.classList.add("anim-slide");
     }  else if ( ariaLabel.includes("pot")) {
       img.classList.add("anim-slide-up");
-    }  else if ( ariaLabel.includes("leaf")) {
+    }  else if ( ariaLabel.includes("car")) {
+      img.classList.add("anim-slide-right");
+    }   else if ( ariaLabel.includes("leaf")) {
       img.classList.add("autumn-leaf");
     } else if (ariaLabel.includes("cap")) {
       img.classList.add("anim-rotate");
