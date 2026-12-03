@@ -184,7 +184,7 @@ window.addEventListener("resize", () => {
 });
 let heart = document.getElementById("heart");
 
-let current = "november";
+let current = "december";
 let year = 2026;
 
 let now = new Date();
@@ -219,4 +219,4 @@ currentText=negative
       heart.innerText = mainText;
     heart.style.fontSize=fontSize
     }, 1000);
-  }, 10000);
+  }, 15000);
